@@ -13,7 +13,13 @@
 
 
 ## Profile Summary
-#### I am a highly driven Computer Science student exploring creative expression through modeling while developing a strong foundation in programming and problem-solving. I thrive on diving deep into code, exploring new technologies, and bringing a positive, adaptable mindset to every challenge. I am committed to leveraging both my technical skills and creative passions to build innovative solutions. My journey into Computer Science is driven by curiosity and a desire to build. While currently focusing on academic coursework in Programming 1 & 2 and mastering foundational languages like Python, I am constantly exploring the practical application of development tools like Git and GitHub. I excel at detailed, accurate work, a skill refined through high-volume roles, which translates into a meticulous approach to coding and debugging. I'm eager to connect with innovative teams where I can leverage my technical aptitude to deliver clean, scalable code.
+#### I am a third-year Computer Science student at Elizabeth City State University, an undergraduate researcher, and an Army ROTC Cadet with a strong interest in artificial intelligence, machine learning, computer vision, and software development.
+
+My research experience includes contributing to the development and publication of ClassAligned, a collaborative research initiative examining the applications of artificial intelligence in education. I am also expanding my research knowledge in remote sensing, synthetic aperture radar (SAR), satellite imagery, and image processing techniques.
+
+Through participation in SGX3, ADMI, and various technical development programs, I have strengthened my skills in programming, computational problem-solving, research methodologies, and technical communication. My technical background includes Python, C++, Git, GitHub, and object-oriented programming.
+
+I am interested in pursuing research and professional opportunities that advance emerging technologies, encourage interdisciplinary collaboration, and explore innovative computational solutions to real-world challenges.
 
 
 
