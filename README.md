@@ -51,7 +51,7 @@ Location: Elizabeth City, NC
 
 ### Program Participation & Certifications
 
-**Active participant in professional and technical development initiatives focused on scientific computing, collaborative research, software development, and science gateway technologies. Completed training in Git, GitHub, and Spring Boot while expanding my understanding of research computing environments.
+**Active participant in professional and technical development initiatives focused on scientific computing, collaborative research, software development, and science gateway technologies. Completed training in Git, GitHub, and Spring Boot while expanding my understanding of research computing environments.**
 
 **Courses Completed** — Amigoscode
 - Spring Boot for Beginners
