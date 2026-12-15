@@ -51,16 +51,34 @@ Location: Elizabeth City, NC
 
 ### Program Participation & Certifications
 
-**Science Gateways Community Institute (SGCI/SGX3) Program:** Active Participant, Completed the required professional development curriculum, including core training in Git/GitHub and Spring Boot.
+**Active participant in professional and technical development initiatives focused on scientific computing, collaborative research, software development, and science gateway technologies. Completed training in Git, GitHub, and Spring Boot while expanding my understanding of research computing environments.
 
-**Courses Completed (Amigoscode):** Spring Boot for Beginners, Git & GitHub Fundamentals, Terminal, Bash & VIM Essentials
+**Courses Completed** — Amigoscode
+- Spring Boot for Beginners
+- Git & GitHub Fundamentals
+- Terminal, Bash & VIM Essentials
+Additional Training & Professional Development
+- Microsoft 365 Certification
+- Artificial Intelligence Training
+- Canva Design Skills for Students
+- Professional Communication and Collaboration
+- Hackathon Participation
+- FEMA/CERT Training
+
 
 **Design and Communication Training:** Completed CANVA Design Skills for Students training, Completed Slack Profile setup and professional introduction.
 
 
 ### Techincal Research and Communication:
 
-**SGCI/SGX3 Webinar Reviews:** Wrote detailed, 2-page reviews/summaries on technical topics, including: Resource Providers of Science Gateways webinar. Turn Your Data Portal into a Science Gateway With Globus Compute webinar.
+**SGCI/SGX3 Webinar Reviews:** SGCI/SGX3 Technical Webinar Reviews
+
+Developed detailed technical reviews and summaries of research-focused webinars, strengthening my ability to interpret complex technical information and communicate it effectively.
+
+Topics included:
+- Resource Providers of Science Gateways
+- Turn Your Data Portal into a Science Gateway With Globus Compute
+These experiences expanded my understanding of scientific computing infrastructure, research accessibility, computational resources, and the role technology plays in supporting scientific discovery.
 
 
 ### University Education:
@@ -108,10 +126,16 @@ Location: Elizabeth City, NC
 | Networking: | Actively networked with photographers, designers, and other industry professionals to build connections and explore opportunities. |
 
 
-| October 2025 - Current | MCSET Department Desk Assistant |
+| October 2025 - December 2026 | MCSET Department Desk Assistant |
 | ------ | ----------- |
 | Administrative and Project Support:   | Executed essential administrative and clerical tasks, including preparing and maintaining departmental documents, organizing mail and package deliveries, and supporting staff with various projects. |
 | Customer Service and Resource Referral: | Provided exceptional front-line customer service and resource referral for the MCSET (Mathematics, Computer Science, Engineering, and Technology) Department, greeting students, faculty, and visitors. |
 | Front Desk and Operations Management:   | Managed all front desk operations, including answering a multi-line phone system, directing inquiries, scheduling appointments for department faculty, and maintaining a professional and organized reception area. |
+
+
+| December 2026 - Current | Current	Barnes & Noble Bookseller |
+| ------ | ----------- |
+| Customer Service & Engagement:   | Assist customers with locating books, educational materials, and merchandise while providing knowledgeable recommendations and maintaining a positive shopping experience. |
+| Retail Operations & Inventory Management: | Support daily store operations through transaction processing, merchandise organization, inventory management, and restocking.
 
 
